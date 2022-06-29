@@ -4,7 +4,9 @@ A quoi ça sert :
 **français**
 
    Ce plugin est la version 2 de [ScratchtHome3D](https://github.com/technologiescollege/ScratchHome) développé pour la communication entre [Scratch](https://scratch.mit.edu/) et [SweetHome3D](http://sweethome3d.com/). il est adaptér pour fonctionner avec Scratch 3 en créant l'Extension ScratchHome et il utilise un serveur Python pour relayer toutes les informations entre Scratch et le plugin dans SweetHome3D.
-*fonctionnalités*
+
+fonctionnalités
+
 - Modifier la couleur des objets dans SH3D depuis Scratch
 - Etéindre ou Allumer des Lampes.
 - Récuperer la position en temps réel de L'Observer Camera (Mode visite virtuelle)

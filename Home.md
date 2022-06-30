@@ -1,6 +1,6 @@
 Welcome to the ScratchHome2.0 wiki!
 
-**English**
+**english**
 
 What's the point :
 

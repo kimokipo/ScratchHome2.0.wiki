@@ -1,9 +1,9 @@
 # english
 
 - Download the plugin zip file [https://github.com/kimokipo/ScratchHome2.0/releases/latest](https://github.com/kimokipo/ScratchHome2.0/releases/latest)
-- Export the zip file in the **plugins folder of SweetHome3D**: installation_folder\**Sweet Home 3D\plugins**.
+- Unzip file in the **plugins folder of SweetHome3D**: installation_folder\**Sweet Home 3D\plugins**.
 
 # français
 
 - Télécharger le fichier zip du plugin  [https://github.com/kimokipo/ScratchHome2.0/releases/latest](https://github.com/kimokipo/ScratchHome2.0/releases/latest)
-- Exporter le fichier zip dans le **dossier plugins de SweetHome3D** : **dossier_d_installation_de_SweetHome3D\plugins**.
+- Extraire le fichier zip dans le **dossier plugins de SweetHome3D** : **dossier_d_installation_de_SweetHome3D\plugins**.

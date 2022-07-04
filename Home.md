@@ -2,42 +2,42 @@ Welcome to the ScratchHome2.0 wiki!
 
 **english**
 
-What's the point :
+What is it?
 
-   This plugin is version 2 of [ScratchtHome](https://github.com/technologiescollege/ScratchHome) developed for communication between [Scratch](https://scratch.mit.edu/) and [SweetHome3D](https://sweethome3d.com/). it is adapted to work with Scratch 3 by creating the ScratchHome Extension, and it uses a Python server to relay all information between Scratch and the plugin in SweetHome3D.
+   This plugin is [ScratchtHome](https://github.com/technologiescollege/ScratchHome) version 2! It has been developed for communication between [Scratch3](https://scratch.mit.edu/) and [SweetHome3D](https://sweethome3d.com/). It is meaned to work with Scratch 3 by creating the ScratchHome Extension, and it uses a Python server to relay all information between Scratch and the plugin in SweetHome3D.
 
-features:
+Features:
 
-- Change the color of objects in SH3D from Scratch
-- Switch off or on lamps.
-- Retrieve the real-time position of the Observer Camera (Virtual tour mode).
+- Change the color of objects in SH3D from Scratch commands.
+- Switch off or on lamps in SH3D from Scratch commands.
+- Retrieve the real-time position of the Observer Camera (Virtual tour mode) in Scratch from SH3D.
 - Capture clicks on objects in the 3D view of SH3D and send them to Scratch.
 
 Organization of folders:
 
-- JavaProject: the Java project of the developed Plugin
-- ScratchOffline: Offline version of Scratch3 equipped with the ScratchHome extension developed
+- JavaProject: the Java plugin to copy in SH3D folder.
+- ScratchOffline: Offline version of Scratch3 embeds the ScratchHome extension.
 - Extension: source code of the ScratchHome extension
-- Server: source code and executable of the Python server linking the two software
-- Documentation: Video Demonstration of the use of the application.
+- Server: source code and executable of the Python server linking the two software.
+- Documentation: Video Demonstration.
 
 **français**
 
 A quoi ça sert : 
 
-   Ce plugin est la version 2 de [ScratchtHome](https://github.com/technologiescollege/ScratchHome) développé pour la communication entre [Scratch](https://scratch.mit.edu/) et [SweetHome3D](http://sweethome3d.com/). il est adaptér pour fonctionner avec Scratch 3 en créant l'Extension ScratchHome et il utilise un serveur Python pour relayer toutes les informations entre Scratch et le plugin dans SweetHome3D.
+   Ce plugin est la version 2 de [ScratchtHome](https://github.com/technologiescollege/ScratchHome) développé pour la communication entre [Scratch3](https://scratch.mit.edu/) et [SweetHome3D](http://sweethome3d.com/). Il est fonctionne pour Scratch 3 en y ajoutant l'extension ScratchHome et il utilise un serveur Python pour relayer toutes les informations entre Scratch3 et le plugin dans SweetHome3D.
 
-fonctionnalités :
+Fonctionnalités :
 
-- Modifier la couleur des objets dans SH3D depuis Scratch
-- Etéindre ou Allumer des Lampes.
-- Récuperer la position en temps réel de L'Observer Camera (Mode visite virtuelle).
-- Capter les clicks sur les objects dans la vue 3D du SH3D et les envoyer au Scratch.
+- Modifier la couleur des objets dans SH3D depuis des ordres Scratch.
+- Éteindre ou Allumer des lampes dans SH3D depuis des ordres Scratch.
+- Récupérer la position en temps réel de de la caméra/point de vue de l'observateur (Mode visite virtuelle) depuis SH3D vers Scratch.
+- Capter les clics sur les objets dans la vue 3D de SH3D et les envoyer comme événement dans Scratch.
 
 Organisation des dossiers : 
 
-- JavaProject : le projet Java du Plugin developpé
-- ScratchOffline : Version Offline du Scratch3 muni de L'extension ScratchHome developpé
-- Extension : code source de l'extension ScratchHome
-- Server : code source et executable du serveur Python liant les deux logiciels
-- Documentation: Video Demonstration de l'utilisation de l'application.
+- JavaProject : le projet Java du Plugin développé, à copier dans le dossier de SH3D.
+- ScratchOffline : version hors-ligne de Scratch3 muni de l'extension ScratchHome.
+- Extension : code source de l'extension ScratchHome.
+- Server : code source et exécutable du serveur Python liant les deux logiciels.
+- Documentation: vidéos de démonstration.

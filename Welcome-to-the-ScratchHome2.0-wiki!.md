@@ -23,7 +23,7 @@ This plugin is [ScratchtHome](https://github.com/technologiescollege/ScratchHome
 
 ## A quoi ça sert ? 
 
-   Ce plugin est la version 2 de [ScratchtHome](https://github.com/technologiescollege/ScratchHome) développé pour la communication entre [Scratch3](https://scratch.mit.edu/) et [SweetHome3D](http://sweethome3d.com/). Il est fonctionne pour Scratch 3 en y ajoutant l'extension ScratchHome et il utilise un serveur Python pour relayer toutes les informations entre Scratch3 et le plugin dans SweetHome3D.
+Ce plugin est la version 2 de [ScratchtHome](https://github.com/technologiescollege/ScratchHome) développé pour la communication entre [Scratch3](https://scratch.mit.edu/) et [SweetHome3D](http://sweethome3d.com/). Il est fonctionne pour Scratch 3 en y ajoutant l'extension ScratchHome et il utilise un serveur Python pour relayer toutes les informations entre Scratch3 et le plugin dans SweetHome3D.
 
 ## Fonctionnalités
 
